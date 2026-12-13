@@ -1,0 +1,9 @@
+commandsPostDeploy:
+  - id: be0aa7e0-711a-4505-a12a-003e45eea4af
+    label: Load handover checklist reference data
+    type: data
+    command: ""
+    parameters:
+      sfdmuProject: HeliosHandoverRefData
+    runOnlyOnceByOrg: true
+    context: process-deployment-only
